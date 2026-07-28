@@ -55,6 +55,6 @@ The app initially passes clinic state through the doctor section to the doctor c
 
 The outer boundary wraps the whole app, and a second boundary protects the appointments area. That means a failure in one panel does not blank the entire page. `main.jsx` also registers global handlers for runtime errors and unhandled promise rejections because error boundaries do not catch event-handler errors, async errors, or errors thrown outside React rendering.
 
-## Screenshots
+## Live Site
 
-Add the final UI screenshots here before submission.
+Visit here to see a live version of the app: https://ostad-django-m26-assignment.vercel.app
